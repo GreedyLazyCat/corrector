@@ -23,7 +23,7 @@ ERROR_TYPE_LABELS: dict[str, str] = {
 
 def load_test_dataset(path: str | Path) -> list[dict[str, str]]:
     rows: list[dict[str, str]] = []
-    with open(path, mode="r", encoding="utf-8", newline="") as file:
+    with open(path, mode="r", encoding="utf-8-sig", newline="") as file:
         for row in csv.DictReader(file):
             rows.append(
                 {

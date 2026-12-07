@@ -1,4 +1,4 @@
-word_with_typo,correct_word,error_type
+﻿word_with_typo,correct_word,error_type
 компьютр,компьютер,omission
 програма,программа,omission
 привет,привет,correct

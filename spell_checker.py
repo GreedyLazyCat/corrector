@@ -52,7 +52,7 @@ def load_dictionary(path: str | Path) -> tuple[set[str], dict[str, float]]:
     words: set[str] = set()
     frequencies: dict[str, float] = {}
 
-    with open(path, mode="r", encoding="utf-8", newline="") as file:
+    with open(path, mode="r", encoding="utf-8-sig", newline="") as file:
         reader = csv.DictReader(file)
         if reader.fieldnames is None or "word" not in reader.fieldnames:
             raise ValueError(f"Файл словаря CSV должен содержать столбец 'word': {path}")
